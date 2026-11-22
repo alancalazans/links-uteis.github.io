@@ -466,6 +466,20 @@
     "description": "Linguagem de programação da Google"
   },
   {
+    "title": "Goose AI",
+    "href": "https://goose-docs.ai/",
+    "target": "_goose-ai",
+    "img": "goose-ai.webp",
+    "description": "Goose AI Agent"
+  },
+  {
+    "title": "Goose Lang",
+    "href": "https://github.com/aardappel/goose",
+    "target": "_goose-lang",
+    "img": "goose-lang.webp",
+    "description": "Goose Lang"
+  },
+  {
     "title": "Guia JS",
     "href": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide",
     "target": "_mdn",
@@ -1633,6 +1647,13 @@
     "target": "_ubuntu_cdimg",
     "img": "ubuntu_cdimg.webp",
     "description": "Imagens ISOs de diversas distribuições e arquiteturas de interface baseadas em Ubuntu"
+  },
+  {
+    "title": "Wild OS",
+    "href": "https://wildos.io/pt-br/",
+    "target": "_wild-os",
+    "img": "wild-os.webp",
+    "description": "OS baseado em Debian"
   },
   {
     "title": "XFCE-look",
