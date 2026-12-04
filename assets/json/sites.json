@@ -1496,7 +1496,7 @@
   },
   {
     "title": "Debian",
-    "href": "https://www.debian.org/distrib/",
+    "href": "https://www.debian.org/",
     "target": "_debian",
     "img": "debian.webp",
     "description": "Sistema Operacional Debian"
