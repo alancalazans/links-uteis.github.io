@@ -1495,18 +1495,18 @@
     "description": "Repositório de temas e ícones para Linux da arquitetura de interface Cinnamon"
   },
   {
+    "title": "Crunchbang++",
+    "href": "https://crunchbangplusplus.org/",
+    "target": "_crunchbangplusplus",
+    "img": "crunchbangplusplus.webp",
+    "description": "Debian Openbox"
+  },
+  {
     "title": "Debian",
     "href": "https://www.debian.org/",
     "target": "_debian",
     "img": "debian.webp",
     "description": "Sistema Operacional Debian"
-  },
-  {
-    "title": "Debian Unofficial",
-    "href": "https://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/",
-    "target": "_debian_unofficial",
-    "img": "debian_unofficial.webp",
-    "description": "Sistema Operacional Debian não oficial"
   },
   {
     "title": "Deepin Linux",
