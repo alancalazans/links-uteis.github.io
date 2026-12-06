@@ -1509,6 +1509,13 @@
     "description": "Sistema Operacional Debian"
   },
   {
+    "title": "Debian Archive",
+    "href": "https://cdimage.debian.org/cdimage/archive/12.15.0/",
+    "target": "_debian-archive",
+    "img": "debian-archive.webp",
+    "description": "Debian 12.15.0"
+  },
+  {
     "title": "Deepin Linux",
     "href": "https://www.deepin.org/index/en",
     "target": "_deepinlinux",
