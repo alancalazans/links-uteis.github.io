@@ -146,6 +146,69 @@ body {
 #station-status {
   font-size: 0.8rem;
   color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 20px;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+#station-status.is-loading {
+  color: var(--accent-color);
+}
+
+#station-status.is-error {
+  color: #f85149;
+}
+
+.status-loader {
+  width: 13px;
+  height: 13px;
+  border: 2px solid rgba(88, 166, 255, 0.25);
+  border-top-color: var(--accent-color);
+  border-radius: 50%;
+  animation: stream-spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+.loading-dots {
+  display: inline-flex;
+  margin-left: -4px;
+}
+
+.loading-dots span {
+  animation: stream-dot-pulse 1.4s infinite both;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes stream-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes stream-dot-pulse {
+  0%, 80%, 100% {
+    opacity: 0.2;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-loader,
+  .loading-dots span {
+    animation-duration: 2.4s;
+  }
 }
 
 .audio-controls {
